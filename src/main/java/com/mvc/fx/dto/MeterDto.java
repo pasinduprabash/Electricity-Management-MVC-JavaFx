@@ -4,7 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-import java.util.Date;
+import java.sql.Date;
 
 @NoArgsConstructor
 @AllArgsConstructor
@@ -13,7 +13,7 @@ public class MeterDto {
 
     private String meterId;
     private MeterType meterType;
-    private Date installationDate;
+    private Date installion_date;
     private Status_Type status_type;
     private String location;
 
