@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="418.0" prefWidth="460.0" spacing="15" stylesheets="@CustomerForm.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mvc.fx.controller.CustomerController">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+
+    <Label styleClass="form-title" text="Add Customer">
+      <font>
+         <Font name="System Bold" size="18.0" />
+      </font></Label>
+
+    <TextField fx:id="txtCustomerId" prefHeight="42.0" prefWidth="345.0" promptText="Customer ID">
+      <font>
+         <Font size="14.0" />
+      </font></TextField>
+    <TextField fx:id="txtCustomerName" prefHeight="42.0" prefWidth="360.0" promptText="Customer Name">
+      <font>
+         <Font size="14.0" />
+      </font></TextField>
+    <TextField fx:id="txtCustomerAddress" prefHeight="42.0" prefWidth="360.0" promptText="Customer Address">
+      <font>
+         <Font size="14.0" />
+      </font></TextField>
+    <TextField fx:id="txtCustomerContact" prefHeight="42.0" prefWidth="360.0" promptText="Customer Contact">
+      <font>
+         <Font size="14.0" />
+      </font></TextField>
+    <TextField fx:id="txtCustomerEmail" prefHeight="42.0" prefWidth="360.0" promptText="Customer Email">
+      <font>
+         <Font size="14.0" />
+      </font></TextField>
+
+    <HBox alignment="CENTER" spacing="10">
+        <Button fx:id="btnSave" prefHeight="36.0" prefWidth="122.0" styleClass="form-button" text="Save" />
+        <Button fx:id="btnClear" prefHeight="36.0" prefWidth="122.0" styleClass="form-button" text="Clear" />
+    </HBox>
+
+</VBox>

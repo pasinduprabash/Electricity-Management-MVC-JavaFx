@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="639.0" prefWidth="1016.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mvc.fx.view.MeterController">
+
+    <!-- Header -->
+    <Label layoutX="38.0" layoutY="20.0" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Meter Management" />
+
+    <!-- TableView for Meters -->
+    <TableView fx:id="meterTable" layoutX="38.0" layoutY="70.0" prefHeight="450.0" prefWidth="936.0">
+        <columns>
+            <TableColumn prefWidth="120.0" text="Meter ID" />
+            <TableColumn prefWidth="150.0" text="Meter Type" />
+            <TableColumn prefWidth="180.0" text="Installation Date" />
+            <TableColumn prefWidth="150.0" text="Status" />
+            <TableColumn prefWidth="335.0" text="Location" />
+        </columns>
+    </TableView>
+
+    <!-- Action Buttons -->
+    <Button fx:id="btnAddMeter" layoutX="39.0" layoutY="542.0" prefHeight="44.0" prefWidth="135.0" text="Add Meter">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Button>
+    <Button fx:id="btnEditMeter" layoutX="188.0" layoutY="542.0" prefHeight="44.0" prefWidth="142.0" text="Edit Meter">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Button>
+    <Button fx:id="btnDeleteMeter" layoutX="345.0" layoutY="542.0" prefHeight="44.0" prefWidth="150.0" text="Delete Meter">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Button>
+
+</AnchorPane>
